@@ -8,4 +8,5 @@ const line =
   "Son, at my age 'getting lucky' means finding my glasses on the first try. Your grandma laughed, then hid them.";
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { mode: 0o644 });
-// Revision 2026-12-20 evening: hidden glasses line, 110 characters, final.
+// Revision 2026-12-20 evening: hidden glasses line, 110 characters.
+// Second pass: grandma hiding them stays as the closing twist, final.
