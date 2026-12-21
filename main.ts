@@ -1,8 +1,8 @@
-// Grandpa's funniest one-liner.
+// Grandpa's funniest one-liner. Revised for the final round.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "Your grandma says no pie before dinner, so I'm texting from the pantry. Bring milk — we're out of witnesses.";
+  "Your grandma hid my snacks in the vegetable drawer. Bold of her to assume I fear nothing.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", "utf8");
